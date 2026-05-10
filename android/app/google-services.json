@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "338267838619",
+    "project_id": "tripplanner-5f238",
+    "storage_bucket": "tripplanner-5f238.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:338267838619:android:af6f03debdf0b12aeb8e3e",
+        "android_client_info": {
+          "package_name": "com.example.trip_planner_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCWJhJ13iT9T8vrIgfmL2zNWzkJvwrh6zY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
